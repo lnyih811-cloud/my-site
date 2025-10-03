@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>موقعي مع صورة</title>
+    <style>
+      body {
+        background-color: #f0f8ff;
+        font-family: Arial, sans-serif;
+        text-align: center;
+      }
+
+      h1 {
+        color: #007BFF;
+      }
+
+      p {
+        color: #333;
+        font-size: 20px;
+      }
+
+      img {
+        width: 200px; /* حجم الصورة */
+        border-radius: 10px; /* حواف مدورة */
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>أهلاً يوسف 👋</h1>
+    <p>الدرس الثالث: أضفنا صورة 🎨</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Lion_waiting_in_Namibia.jpg/320px-Lion_waiting_in_Namibia.jpg" alt="صورة جميلة">
+  </body>
+</html>
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>انتصاراتي في فري فاير</title>
+    <style>
+      body {
+        background-color: #f0f8ff;
+        font-family: Arial, sans-serif;
+        text-align: center;
+      }
+
+      h1 {
+        color: #007BFF;
+      }
+
+      p {
+        color: #333;
+        font-size: 20px;
+      }
+
+      .win {
+        background-color: #FFD700; /* ذهبي */
+        border: 2px solid #FF8C00;
+        border-radius: 10px;
+        padding: 10px;
+        margin: 10px auto;
+        width: 200px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>انتصاراتي في فري فاير 🎮</h1>
+    <p>أنا يوسف وهزمت اللاعبين التاليين:</p>
+    
+    <div class="win">صلاح</div>
+    <div class="win">عمر</div>
+  </body>
+</html<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>انتصاراتي في فري فاير</title>
+    <style>
+      body {
+        background-color: #f0f8ff;
+        font-family: Arial, sans-serif;
+        text-align: center;
+      }
+
+      h1 {
+        color: #007BFF;
+      }
+
+      p {
+        color: #333;
+        font-size: 20px;
+      }
+
+      .win {
+        background-color: #FFD700;
+        border: 2px solid #FF8C00;
+        border-radius: 10px;
+        padding: 10px;
+        margin: 10px auto;
+        width: 200px;
+        font-weight: bold;
+        cursor: pointer; /* لما تمرر الماوس يتغير شكل اليد */
+      }
+    </style>
+  </head>
+  <body>
+    <h1>انتصاراتي في فري فاير 🎮</h1>
+    <p>أنا يوسف وهزمت اللاعبين التاليين:</p>
+    
+    <div class="win" onclick="alert('يوسف عمك هزمك يا صلاح 😎')">صلاح</div>
+    <div class="win" onclick="alert('يوسف عمك هزمك يا عمر 😎')">عمر</div>
+    
+  </body>
+</html<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>انتصاراتي في فري فاير</title>
+    <style>
+      body {
+        background-color: #f0f8ff;
+        font-family: Arial, sans-serif;
+        text-align: center;
+      }
+
+      h1 {
+        color: #007BFF;
+      }
+
+      p {
+        color: #333;
+        font-size: 20px;
+      }
+
+      .win {
+        background-color: #FFD700;
+        border: 2px solid #FF8C00;
+        border-radius: 10px;
+        padding: 10px;
+        margin: 10px auto;
+        width: 200px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+
+      #message {
+        margin-top: 20px;
+        font-size: 18px;
+        color: red;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>انتصاراتي في فري فاير 🎮</h1>
+    <p>أنا يوسف وهزمت اللاعبين التاليين:</p>
+    
+    <div class="win" onclick="showMessage('يوسف عمك هزمك يا صلاح 😎')">صلاح</div>
+    <div class="win" onclick="showMessage('يوسف عمك هزمك يا عمر 😎')">عمر</div>
+    <div class="win" onclick="showMessage('يوسف عمك هزمك يا مازن 😎')">مازن</div>
+    
+    <div id="message"></div>
+
+    <script>
+      function showMessage(text) {
+        document.getElementById('message').innerText = text;
+      }
+    </script>
+    
+  </body>
+</html>
